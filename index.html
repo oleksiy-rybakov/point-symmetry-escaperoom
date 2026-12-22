@@ -318,11 +318,12 @@ function tiles(d,a,done){
 }
 const lockRows=['738491627','271536849','935284716','526319487','1638Z7254','459162873','812649357','697423185','384751962'];
 function dial(d,a,done){
+ const rowY=y=>330-(y-1)*35;
  let b='';
  for(let i=1;i<=9;i++){
-  b+=label(24+35*i,370,i,17,'#803726')+label(21,365-i*35-29,i,17,'#803726');
+  b+=label(24+35*i,370,i,17,'#803726')+label(21,rowY(i)+6,i,17,'#803726');
   for(let j=1;j<=9;j++){
-   let c=lockRows[9-j][i-1],px=24+35*i,py=330-(j-1)*35;
+   let c=lockRows[9-j][i-1],px=24+35*i,py=rowY(j);
    let selected=done&&['6,3','7,2','4,8'].includes([i,j].join(','));
    b+=circle(px,py,15,c==='Z'?'#9e3030':selected?'#0c6559':'#f3e5c4','stroke="#b3975c" stroke-width="1"')+label(px,py+6,c,18,c==='Z'||selected?'#fff':'#233e52');
   }
