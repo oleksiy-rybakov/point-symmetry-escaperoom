@@ -79,6 +79,54 @@ dl{margin:0}dt{font-weight:700;color:#0c6151}dd{margin:.16rem 0 0}.toggles label
 @media(min-width:741px) and (max-width:960px) and (orientation:portrait){.intro,.victory{padding:21rem 8% 2.5rem}.cover .land{height:30rem}.lead,.go,.setup,.resume{max-width:37rem}.brand span,.navBtn.lex span,.navBtn.audio span{display:inline}.brand span{display:block}.playing .brand span,.playing .navBtn.audio span,.playing .navBtn.lex span{display:none}}
 @media print{body{background:white!important;color:#122535!important;font:11pt/1.35 'Segoe UI',sans-serif!important}body>*{display:none!important}body #print{display:block!important}#print section{break-inside:avoid;margin:0 0 .75rem}#print p{white-space:pre-wrap;overflow-wrap:anywhere}#print h1{color:#154c44;font-size:18pt;margin:0 0 .8rem}}
 
+/* Zeichenwerkzeuge */
+.kitlink{display:grid;width:100%;padding:1rem 1.28rem;grid-template-columns:1fr 1fr;gap:.55rem;border-top:1px solid #a3cad438;text-align:left;background:#021e3445}
+.kitlink>span:first-child{grid-column:1/-1;color:#e3eff7;font-size:.95rem;font-weight:650}
+.kititem{display:flex;align-items:center;gap:.32rem;color:#ffe4a9;white-space:nowrap;font-size:.92rem;border:1px solid #f3cb7552;padding:.36rem .45rem;border-radius:.58rem;background:#19485a}
+.kititem>svg:first-child{width:1.75rem;height:1.75rem;flex-shrink:0}.kititem>.ico{width:1rem;margin-left:auto}
+.kititem.sealed{background:#01182c5c;border-color:#accbda42;color:#c2d7e8}
+.kititem.sealed>svg:first-child{opacity:.64;filter:grayscale(.8)}.kitlink:hover{background:#244465}
+.toolWin,.kitdetail{display:flex;gap:.83rem;padding:.76rem 1rem;margin:.75rem 0 0;align-items:center;background:linear-gradient(125deg,#fff5d5,#fcecc2);border:1px solid #dcb967;border-radius:.78rem;color:#573714}
+.kitdetail{background:#fff8e4;margin:.8rem 0;align-items:flex-start}
+.toolWin>svg,.kitdetail>svg{width:3.3rem;flex-shrink:0}
+.toolWin>svg{animation:winTool .55s ease-out}
+.toolWin b{font-size:1.1rem}.toolWin p{font-size:.96rem}
+@keyframes winTool{from{transform:rotate(-15deg) scale(.5)}to{transform:none}}
+.rehearse{display:grid;grid-template-columns:1fr 1fr;gap:.55rem}.rehearse .plain{justify-content:flex-start;text-align:left}
+.workModal{width:min(94vw,52rem)}.workModal .modalBody{padding-top:.75rem}.workModal .modalActions{margin-top:1rem}.tryLead{margin:0 0 .75rem;color:#3f596b}
+.lab{color:#152f42;position:relative;min-width:0}.lab .toolTabs{display:flex;gap:.5rem;align-items:stretch}
+.device{min-height:2.86rem;padding:.38rem .9rem;border:1.5px solid #d5ccba;border-radius:.68rem;color:#1c3f4e;background:#fffefa;font-size:.98rem}
+.device[aria-pressed=true]{color:#005a4d;background:#dcf4ea;border-color:#007360;box-shadow:inset 0 0 0 1.2px #007360}
+.device:disabled{background:#ece9df;color:#6b6b64}.device:disabled svg{filter:grayscale(.86)}
+.device svg:first-child{width:1.95rem;height:1.95rem}.device .ico{width:.9rem}
+.device:hover:not(:disabled),.snapkey:hover{border-color:#007360;background:#e6f4eb}
+.labPrompt{margin:.75rem 0 .82rem;display:flex;gap:.75rem;align-items:baseline;color:#1e4449;line-height:1.45}
+.labPrompt b{color:#065f54;white-space:nowrap;font-size:.95rem}.labPrompt span{flex:1}
+.labGrid{display:grid;grid-template-columns:minmax(0,1fr) clamp(12.1rem,16vw,14.4rem);gap:1rem;align-items:start}
+.paperPad{background:#fffefb;border:1px solid #abc7c7;border-radius:.7rem;align-self:start;min-width:0}
+.drawPaper{display:block;width:100%;height:auto;touch-action:none;user-select:none;-webkit-user-select:none;cursor:crosshair;-webkit-tap-highlight-color:transparent;border-radius:.7rem}
+.drawPaper{pointer-events:all}.drawPaper *{pointer-events:none}.drawPaper:focus-visible{outline:2.5px solid #097360}.drawPaper[tabindex="-1"]{cursor:default;touch-action:auto}
+#toolCase{grid-column:1/-1}
+.freshLine{animation:sketchLine .72s ease-out}
+@keyframes sketchLine{0%{stroke-dasharray:1;stroke-dashoffset:1}99%{stroke-dasharray:1;stroke-dashoffset:0}100%{stroke-dasharray:none}}
+.labRight{display:flex;flex-direction:column;gap:.8rem;min-width:0}.labLive{color:#294c61;font-size:1rem;line-height:1.4;padding:.72rem .8rem;background:#edf3f2;border-radius:.6rem;min-height:3.9rem}
+.labLive b{color:#055b51}.invalid{color:#972a1d;font-weight:600}.labLive:has(.invalid){background:#fff1df}
+.snapbuttons{display:flex;flex-wrap:wrap;gap:.43rem}.snapkey{min-width:2.45rem;font-size:1rem;min-height:2.42rem;border-radius:.56rem;background:#fffdf6;color:#184665;border:1px solid #acc2c8;padding:.27rem .54rem}
+.lab .btn.makeStroke{width:100%;padding:.65rem .5rem;font-size:.96rem;gap:.36rem;text-align:center;min-height:2.85rem}
+.lab .btn.makeStroke:disabled,.checkrow .green:disabled{color:#536871;background:#e3e9e9;box-shadow:none;border-color:#c3d1d1}
+.opening{background:#fff2cf;border-radius:.62rem;border:1px solid #ead3a2;text-align:left;padding:.6rem .65rem;color:#714711}.opening label{display:flex;justify-content:space-between;font-size:.92rem;gap:.5rem}
+.opening input{display:block;width:100%;padding:0;margin:.65rem 0 .2rem;accent-color:#087362;cursor:pointer}.opening>span{display:block;font-size:.86rem}
+.editStrokes{display:flex;gap:.36rem 1rem;align-items:center;flex-wrap:wrap}.editStrokes .plain{font-size:.9rem}
+.labOK{border-radius:.7rem;line-height:1.53;padding:.74rem;background:#e5f3e7;color:#134e42;overflow-wrap:anywhere}
+.labOK .ico{width:1.12rem}.labOK p{margin:.38rem 0;font-size:.95rem}.labOK .extra{flex-wrap:wrap}
+.labOK .extra input{max-width:5rem}.labOK small{font-weight:550}
+.labSheet .question{font-size:1.01rem}.labSheet #board{margin-top:.95rem}.labSheet .checkrow{padding-top:.8rem}
+@media(min-width:961px) and (max-width:1150px){.kitlink{padding:.86rem .74rem;gap:.37rem}.kititem{padding:.34rem;font-size:.86rem}.kititem>svg:first-child{width:1.52rem}.labGrid{gap:.7rem;grid-template-columns:minmax(0,1fr) 11.6rem}.lab .btn.makeStroke{font-size:.88rem}.snapkey{min-width:2.33rem;padding-inline:.46rem}}
+@media(max-width:960px){.kitlink{grid-column:1/-1;padding:.48rem 1rem;display:flex;align-items:center;justify-content:flex-start;gap:.75rem}.kititem{padding:.15rem .65rem}.kititem>svg:first-child{width:1.5rem;height:1.5rem}.kitlink>span:first-child{margin-right:auto}.labSheet .toolsNote{display:none}}
+@media(max-width:720px){.labGrid{display:block}.labRight{margin-top:.65rem;gap:.54rem}.labLive{min-height:0;padding:.52rem .7rem}.toolTabs .device{flex:1;padding:.3rem;min-height:2.6rem;font-size:.89rem;gap:.3rem}.toolTabs .device svg:first-child{width:1.55rem;height:1.6rem}.labPrompt{flex-wrap:wrap;gap:.2rem .65rem;font-size:.95rem}.labPrompt span{flex:1 1 16rem}.labPrompt b{font-size:.88rem}.snapbuttons{gap:.43rem}.snapkey{flex:1;min-width:2.64rem;max-width:4rem;min-height:2.65rem}.editStrokes{justify-content:space-between}.opening input{margin:.42rem 0 .25rem}.lab .toolTabs{gap:.28rem}.labSheet .question{font-size:.96rem}.kitlink{flex-wrap:wrap;gap:.4rem;padding:.43rem .65rem}.kitlink>span:first-child{font-size:.83rem}.kititem{font-size:.84rem;padding:.17rem .42rem}.workModal .modalBody{padding:.84rem}.rehearse{grid-template-columns:1fr}.labSheet .checkrow .btn{font-size:.87rem}.labSheet .checkrow .btn .ico{display:none}}
+@media(max-width:410px){.kitlink>span:first-child{display:none}.kitlink{justify-content:center}.kititem{flex:1;justify-content:center}.snapkey{min-width:2.27rem}.toolTabs .device{font-size:.83rem}.toolTabs .device svg:first-child{width:1.28rem}.device .ico{display:none}.labPrompt{font-size:.91rem}}
+@media(prefers-reduced-motion:reduce){.freshLine,.toolWin>svg{animation:none}}
+
 </style>
 </head>
 <body class="cover">
@@ -349,6 +397,428 @@ function boardHTML(d,a,done){
  }
 }
 
+const studio=(()=>{
+const namesT=['Lineal','Zirkel','Stift'];
+const glyph=i=>svg('0 0 56 56',[
+`<g transform="rotate(-38 28 28)"><rect x="2" y="18" width="52" height="20" rx="3" fill="#e1a84c" stroke="#764221" stroke-width="2"/><path d="M4 20H52V33H4Z" fill="#ffe299"/><g stroke="#733f24" stroke-width="1.5">${Array.from({length:11},(_,n)=>`<path d="M${6+n*4.4} 19v${n%5?6:11}"/>`).join('')}</g><circle cx="7" cy="33" r="2" fill="#794526"/></g>`,
+`<g stroke-linejoin="round"><path d="M23 15 7 53 29 20 47 53 33 14Z" fill="#b3c9cf" stroke="#1b364c" stroke-width="2.1"/><path d="M28 2V12M12 32H45" fill="none" stroke="#ae6d23" stroke-width="4"/><path d="M38 31 45 45 50 42 43 29Z" stroke="#672b25" stroke-width="1.8" fill="#b83732"/>${circle(28,15,8,'#ffcb64','stroke="#743f1b" stroke-width="2"')}${circle(28,15,3,'#76532f')}</g>`,
+`<g transform="rotate(39 28 28)" stroke="#654831" stroke-width="1.8" stroke-linejoin="round"><path d="M21 7h14v32l-7 14-7-14Z" fill="#f3c984"/><path d="M21 9h14v30H21Z" fill="#138375"/><path d="M25 14v23" stroke="#68d5bc" stroke-width="3"/><rect x="21" y="3" width="14" height="10" rx="2" fill="#cb5540"/><path d="M25 47h6l-3 6Z" fill="#063124"/></g>`
+][i]);
+const L=(a,b,q,seg=false)=>({k:0,a,b,q,seg});
+const C=(a,b,q)=>({k:1,a,b,q});
+const arc=(a,b,q,keep=false)=>({k:1,a,b,q,arc:true,keep});
+const M=(name,slot,q)=>({k:2,name,slot,q});
+const triplet=(p,center,mark,slot)=>[L(p,center,`Legt die Gerade durch ${p} und ${center}.`),C(center,p,`Tragt die Entfernung von ${center} zu ${p} auf die Gegenseite ab.`),M(mark,slot,`Markiert ${mark} am Schnitt von Gerade und Kreisbogen gegenüber von ${p}.`)];
+const plans={
+ 3:[L('A','Z','Legt das Lineal durch A und Z. Zeichnet die erste Gerade.'),L('B','Z','Zeichnet die zweite Gerade durch B und Z.'),M('A′',0,'Wo liegt A′? Messt ab Z auf der anderen Seite die gleiche Strecke ab.'),M('B′',1,'Setzt den Bildpunkt B′ auf die zweite Gerade.'),M('Z′',2,'Setzt Z′. Wohin bewegt sich der Drehpunkt selbst?')],
+ 6:[L('A','A′','Verbindet das erste Briefpaar A und A′.'),L('B','B′','Verbindet nun B und B′.'),M('Z',0,'Markiert das gemeinsame Zentrum beider Briefpaare.'),L('C','Z','Zeichnet die Gerade, auf der auch C′ liegen muss.'),C('Z','C','Legt die Zirkelspitze auf das Zentrum und öffnet bis C. Schlagt den Bogen auf die andere Seite.'),M('C′',1,'Setzt C′ dort, wo der Bogen die Gerade gegenüber von C schneidet.')],
+ 7:[L('P','P′','Zeichnet zuerst die Gerade durch P und P′.'),arc('P','P′','Stecht in P ein. Wählt eine Öffnung größer als die halbe Strecke PP′. Höchstens 7 Einheiten passen auf das Blatt.'),arc('P′','P','Stecht in P′ ein. Nutzt dieselbe Öffnung für das zweite Bogenpaar.',true),L('U','V','Zeichnet die Mittelsenkrechte durch die beiden Bogenschnittpunkte U und V.'),M('Z',0,'Markiert die Mitte von PP′. Das feine Raster zeigt halbe Einheiten.'),...triplet('D','Z','D′',1)],
+ 10:[...triplet('A','Z','A′',0),...triplet('B','Z','B′',1),...triplet('C','Z','C′',2),L('A′','B′','Verbindet A′ mit B′ zur ersten Glaskante.',true),L('B′','C′','Zeichnet die zweite Glaskante B′C′.',true),L('C′','A′','Schließt das Bilddreieck mit C′A′.',true)],
+ 13:[L('A','C','Welche beiden bekannten Ecken liegen sich gegenüber? Zeichnet ihre Diagonale.',true),M('Z',0,'Markiert das Zentrum des Parallelogramms auf der Diagonalen.'),L('B','Z','Zeichnet die Gerade, auf der die zweite Diagonale liegt.'),C('Z','B','Übertragt den richtigen Abstand auf die andere Seite des Zentrums.'),M('D',1,'Markiert die fehlende Ecke D. Prüft die gegenüberliegenden Seiten.')],
+ 17:[...triplet('K','Z₁','K′',0),...triplet('K′','Z₂','K″',2),M('P′',1,'Spiegelt jetzt P selbstständig an Z₁. Setzt P′.'),M('P″',3,'Spiegelt P′ an Z₂. Markiert P″ und vergleicht Start und Ende.')]
+};
+const demo={t:'Die kleine Werkstatt',pts:{A:[-3,2],Z:[1,1]},ans:[[5,0]],labels:['A′'],key:-1};
+plans[-1]=triplet('A','Z','A′',0);
+for(const key of [3,6,7,10,13,17])tasks[key].key=key;
+tasks[7].pts={P:[-3,-2],'P′':[6,3],D:[-1,3]};
+const adapt=(i,line,q,h)=>{Object.assign(tasks[i],{line,q});if(h)tasks[i].h=h};
+rooms[0].min=7; rooms[2].min=14; rooms[3].min=13;
+rooms[0].talk[1]='Das erste Messingrad hält eine Schublade unter dem Backblech verschlossen. Darin steckt unser verschwundenes Holzlineal!';
+rooms[1].talk[0]='Endlich haben wir das Lineal! Die Lampenhalterungen liegen immer zu zweit auf einer Geraden durch die Mitte.';
+rooms[1].talk[1]='Ganz hinten an der Lichterleiste hängt noch ein verschlossenes Etui. Darin glitzert ein Messingzirkel.';
+rooms[2].talk[1]='Mit eurem Lineal und dem Zirkel könnt ihr den Sortiertisch reparieren. Wir brauchen die Mitte und den Platz für den letzten Umschlag.';
+rooms[3].talk[1]='Wir haben schon beide Werkzeuge. Lasst die feinen Kreisbögen stehen, damit ich euren Bauplan prüfen kann.';
+tasks[2].line='Unter dem Blech steckt das Holzlineal. Ergänzt das Muster und öffnet die Schublade!';
+tasks[5].line='Das zweite Messingrad öffnet das Zirkeletui. Die Lampen auf der Leiste verraten die richtige Einstellung.';
+adapt(3,'Das Lineal ist frei! Legt die lange Kante durch die Lampe und die Aufhängung.',
+ 'Spiegelt A(−4|3), B(2|4) und Z(0|0) an Z. Zeichnet mit dem freigeschalteten Lineal die Hilfsgeraden und markiert die Bildpunkte mit dem Stift.');
+adapt(6,'Der Messingzirkel ist da! Damit könnt ihr die Entfernung des letzten Briefes genau übertragen.',
+ 'Findet mit dem Lineal das Zentrum der Briefpaare A und A′ sowie B und B′. Konstruiert dann mit Lineal und Zirkel den Bildpunkt zu C(1|−2).');
+adapt(7,'Die Mitte liegt zwischen den Gitterlinien. Lasst die Öffnung beim Umsetzen des Zirkels unverändert.',
+ 'Konstruiert die Mitte Z von PP′ und spiegelt D an Z. Übertragt die Konstruktion auf Blatt 1 und begründet euer Vorgehen. P(−3|−2), P′(6|3), D(−1|3).',
+ ['Konstruiert die Mittelsenkrechte von PP′. Zwei gleich große Kreise um P und P′ schneiden sich in zwei Punkten, wenn der Radius größer als die halbe Strecke ist.','Probiert eine Öffnung von 6 Einheiten. Die Gerade durch die beiden Schnittpunkte U und V halbiert PP′. Spiegelt D anschließend an Z.']);
+adapt(10,'Mit jeder richtig gesetzten Spitze kehrt ein Stück des Sterns zurück.',
+ 'Spiegelt das Dreieck A(−3|1), B(−1|4), C(0|1) an Z(1|0). Konstruiert die drei Bildpunkte und verbindet sie mit dem Lineal. Zeichnet auf Blatt 2 mit.');
+adapt(13,'Die vierte Ecke wurde abgerissen. Auf der Rückseite steht nur noch „Parallelogramm“.',
+ 'A(−5|−2), B(1|−2) und C(3|4) sind aufeinanderfolgende Ecken eines Parallelogramms ABCD. Konstruiert das Zentrum Z und die fehlende Ecke D.');
+adapt(17,'Zwei Räder greifen ineinander. Verfolgt beide Zapfen, damit wir den Schlitten aus der Verriegelung ziehen können.',
+ 'Spiegelt zuerst an Z₁(0|1), dann an Z₂(1|−1). Konstruiert beide Bilder von K(−2|−1). Setzt die Bilder von P(−4|2) selbstständig. Wie viele Schritte geht es vom Start zum Ziel nach rechts?');
+const dist=(a,b)=>Math.hypot(a[0]-b[0],a[1]-b[1]);
+const same=(a,b)=>a&&b&&dist(a,b)<1e-5;
+const fmt=p=>`(${txtNum(p[0])}|${txtNum(p[1])})`;
+function stateOf(d,history){
+ let pts={...d.pts},ans=[],ops=[],steps=plans[d.key],radius=0;
+ for(let i=0;i<history.length&&i<steps.length;i++){
+  let step=steps[i],val=history[i];
+  if(step.k===2){
+   let pt=val.p;pts[step.name]=pt;ans[2*step.slot]=pt[0];ans[2*step.slot+1]=pt[1];
+  }else{
+   let a=pts[step.a],b=pts[step.b];
+   if(step.arc){
+    radius=val.r;
+    if(step.keep){
+     const offset=Math.sqrt(radius*radius-(dist(a,b)/2)**2)/dist(a,b);
+     const mid=[(a[0]+b[0])/2,(a[1]+b[1])/2];
+     const v=[(a[1]-b[1])*offset,(b[0]-a[0])*offset];
+     [pts.U,pts.V]=[1,-1].map(k=>[mid[0]+k*v[0],mid[1]+k*v[1]]).sort((a,b)=>b[1]-a[1]);
+    }
+   }
+   ops.push({step,a,b,radius,index:i})
+  }
+ }
+ return {pts,ops,ans,radius,steps,step:steps[history.length],length:history.length};
+}
+function testStep(d,st,tool,from,to,r){
+ const step=st.step;
+ if(!step)return {err:'Die Konstruktion ist schon fertig.'};
+ if(tool!==step.k)return {err:step.k===0?'Für eine gerade Linie braucht ihr das Lineal.':step.k===1?'Übertragt die Länge mit dem Zirkel.':'Wählt den Stift, um den gesuchten Punkt zu markieren.'};
+ if(!from)return {err:'Tippt zuerst auf die Zeichnung.'};
+ if(tool===2){
+  let target=d.ans.flat().slice(2*step.slot,2*step.slot+2);
+  if(!same(from,target)){
+   let help=step.name==='Z'?'Kontrolliert die Mitte der Verbindungsstrecke.':step.name==='Z′'?'Der Drehpunkt bleibt bei einer halben Drehung an seiner Stelle.':step.name==='P″'?'Nehmt P′ als Ausgangspunkt und Z₂ als Zentrum.':step.name==='P′'?'Vergleicht die Schritte von P nach Z₁ und von Z₁ nach P′.':'Prüft die Richtung und den Abstand zum Zentrum.';
+   return {err:`${fmt(from)} passt noch nicht. ${help}`};
+  }
+  return {p:from.slice()}
+ }
+ const a=st.pts[step.a],b=st.pts[step.b];
+ if(tool===0){
+  if(!to||same(from,to))return {err:'Legt die Kante an zwei verschiedenen Punkten an.'};
+  const on=p=>Math.abs((b[0]-a[0])*(p[1]-a[1])-(b[1]-a[1])*(p[0]-a[0]))/dist(a,b)<1e-5;
+  let fits=step.seg?(same(a,from)&&same(b,to)||same(b,from)&&same(a,to)):on(from)&&on(to);
+  if(!fits)return {err:step.seg?'Die Enden passen noch nicht. Verbindet genau die beiden gesuchten Punkte.':'Die Kante muss durch beide gesuchten Punkte verlaufen. Setzt das Lineal neu an.'};
+  return {line:true};
+ }
+ if(!same(from,a))return {err:step.arc?`Stecht die Nadel in ${step.a} ein.`:'Die Nadel gehört in das aktuelle Spiegelzentrum. Die Mine bestimmt den Abstand.'};
+ if(step.arc){
+  if(!Number.isFinite(r)||r<=dist(a,b)/2||r>7)return {err:'Die Bögen müssen sich zweimal schneiden. Öffnet den Zirkel weiter als die halbe Strecke PP′.'};
+  if(step.keep&&Math.abs(r-st.radius)>1e-5)return {err:'Behaltet die Öffnung des ersten Bogenpaars bei.'};
+  return {r};
+ }
+ if(!to||Math.abs(dist(a,b)-dist(from,to))>1e-5||!same(to,b))return {err:'Die Öffnung passt noch nicht. Setzt die Mine auf den Punkt, den ihr spiegeln wollt.'};
+ return {r:dist(a,b)};
+}
+const has=d=>!!d&&Number.isInteger(d.key)&&!!plans[d.key];
+const history=d=>s?.work?.[d.key]||[];
+const ready=d=>!has(d)||history(d).length===plans[d.key].length;
+const unlocked=(i,n)=>i===2||n>=(i===0?3:6);
+const inventory=()=>`<button type="button" class="kitlink" data-act="kit" aria-label="Werkzeugkoffer öffnen"><span>Werkzeugkoffer</span>${[0,1].map(i=>`<span class="kititem ${unlocked(i,s.done)?'owned':'sealed'}">${glyph(i)}${namesT[i]}${icon(unlocked(i,s.done)?'check':'lock')}</span>`).join('')}</button>`;
+const prize=n=>[3,6].includes(n)?`<div class="toolWin">${glyph(n===3?0:1)}<div><b>${n===3?'Lineal':'Zirkel'} freigeschaltet!</b><p>${n===3?'Legt die Kante in der Laternenwerkstatt durch zwei Punkte.':'Stecht in der Weihnachtspost die Nadel ein und öffnet den Zirkel bis zum Brief.'}</p></div></div>`:'';
+
+const X=x=>320+x*40,Y=y=>250-y*40;
+const px=p=>[X(p[0]),Y(p[1])];
+const screenAngle=(a,b)=>Math.atan2(b[1]-a[1],b[0]-a[0]);
+const nrm=k=>Number(k.toFixed(3));
+const path=(p,stroke,width=2,extra='')=>`<path d="${p}" fill="none" stroke="${stroke}" stroke-width="${width}" stroke-linecap="round" stroke-linejoin="round" ${extra}/>`;
+const line2=(a,b,col,w,more='')=>line(...a,...b,col,w,more);
+function arcPath(a,r,theta,span,col,extra=''){
+ let xy=t=>[nrm(a[0]+r*Math.cos(t)),nrm(a[1]+r*Math.sin(t))].join(' ');
+ return path(`M${xy(theta)} A${nrm(r)} ${nrm(r)} 0 ${Math.abs(span)>Math.PI?1:0} ${span>0?1:0} ${xy(theta+span)}`,col,2.4,extra);
+}
+function edge(a,b,seg,col,extra=''){
+ let d=dist(a,b);if(!d)return '';
+ let x=(b[0]-a[0])/d,y=(b[1]-a[1])/d;
+ return line2(seg?a:[a[0]-850*x,a[1]-850*y],seg?b:[b[0]+850*x,b[1]+850*y],col,seg?3.5:2.3,extra);
+}
+function ruler(a,b){
+ let deg=screenAngle(a,b)*180/Math.PI;
+ if(deg>90)deg-=180;if(deg<-90)deg+=180;
+ const ticks=Array.from({length:69},(_,i)=>`<path d="M${i*20-680} 1v${i%2?7:13}" stroke="#72431a" stroke-width="1.4"/>`).join('');
+ return `<g transform="translate(${a.join(' ')}) rotate(${deg})"><rect x="-690" width="1380" height="31" rx="2.8" fill="#efb44b" fill-opacity=".72" stroke="#9c5916" stroke-width="1.3"/><rect x="-690" y="2" width="1380" height="12" fill="#ffe19c" fill-opacity=".76"/>${ticks}${line(-690,0,690,0,'#7c3e13',2.4)}${line(-690,26,690,26,'#ffebaf',1.7)}</g>`
+}
+function divider(a,b){
+ let d=dist(a,b);if(d<4)return '';
+ let dx=b[0]-a[0],dy=b[1]-a[1],h=Math.max(54,Math.min(96,d*.55));
+ let mx=(a[0]+b[0])/2,my=(a[1]+b[1])/2;
+ let sign=(250-my)*dx-(320-mx)*dy>=0?1:-1;
+ let u=[mx-sign*h*dy/d,my+sign*h*dx/d];
+ let p=u.map((n,j)=>n*.56+a[j]*.44),q=u.map((n,j)=>n*.56+b[j]*.44);
+ let arm=(pt,lead)=>{
+  let len=dist(u,pt);
+  return `<g transform="translate(${u.join(' ')}) rotate(${screenAngle(u,pt)*180/Math.PI})"><path d="M0 -7L${len-16} -4L${len} 0L${len-16} 4L0 7Z" fill="${lead?'#52627c':'#d7e3ed'}" stroke="#203a52" stroke-width="2"/><path d="M9 -3L${len-18} -1" stroke="#fff9cd" stroke-width="1.8"/>${lead?`<rect x="${len-34}" y="-6" width="22" height="12" rx="2" fill="#bf4932" stroke="#663823" stroke-width="1.6"/><path d="M${len-6} -2L${len} 0L${len-6} 2" fill="#202c38"/>`:''}</g>`
+ };
+ return `<g>${line2(p,q,'#725117',6)}${line2(p,q,'#f9d27f',3)}${arm(a,false)}${arm(b,true)}${circle(...u,12,'#dc9f37','stroke="#603812" stroke-width="2.2"')}${circle(...u,7.5,'#ffdf8a','stroke="#ab6820" stroke-width="1.6"')}${line(u[0]-4,u[1]+2,u[0]+4,u[1]-2,'#674019',2.7)}</g>`;
+}
+function circleTrace(a,b,r,style,animate=false){
+ let θ=screenAngle(a,b),radius=style?r*40:dist(a,b),mark=animate?'class="freshLine" pathLength="1"':'';
+ if(!radius)return '';
+ if(style){
+  let delta=Math.acos(Math.min(1,dist(a,b)/(2*radius)));
+  return [-1,1].map(turn=>arcPath(a,radius,θ+turn*delta-.125,.25,'#b93839',mark)).join('');
+ }
+ const plus=[a[0]-(b[1]-a[1]),a[1]+b[0]-a[0]],minus=[a[0]+(b[1]-a[1]),a[1]-(b[0]-a[0])];
+ const sign=dist(plus,[320,250])<dist(minus,[320,250])?1:-1;
+ return arcPath(a,radius,θ,sign*Math.PI,'#ae4528',`opacity=".62" ${mark}`)+arcPath(a,radius,θ+Math.PI-.15,.30,'#ae4528')+(animate?`<g><animateTransform attributeName="transform" type="rotate" from="0 ${a.join(' ')}" to="${sign*180} ${a.join(' ')}" dur=".72s" fill="freeze"/>${divider(a,b)}<animate attributeName="opacity" values="1;1;0" keyTimes="0;0.80;1" dur=".86s" fill="freeze"/></g>`:'');
+}
+function graph(d,st,ui,animate){
+ const isHalf=d.key===7;
+ let out=`<defs><clipPath id="${ui.id}clip"><rect x="20" y="30" width="600" height="440" rx="4"/></clipPath></defs>`;
+ const points=st.pts;
+ for(let x=-7;x<=7;x+=isHalf?.5:1)out+=line(X(x),30,X(x),470,Number.isInteger(x)?'#bacfd4':'#e0e9e9',1);
+ for(let y=-5;y<=5;y+=isHalf?.5:1)out+=line(20,Y(y),620,Y(y),Number.isInteger(y)?'#bacfd4':'#e0e9e9',1);
+ out+=path('M16 250H623m-9 -5 9 5 -9 5M320 476V20m-5 9 5 -9 5 9','#465e6a',1.9)+label(631,240,'x',18)+label(306,19,'y',18);
+ for(let j=-7;j<=7;j++){
+  if(j&&!Object.values(points).some(p=>same(p,[j,0])))out+=label(X(j),Y(0)+18,txtNum(j),15,'#486478');
+  if(j&&Math.abs(j)<=5&&!Object.values(points).some(p=>same(p,[0,j])))out+=label(X(0)-15,Y(j)+5,txtNum(j),15,'#486478');
+ }
+ if(!Object.values(points).some(p=>same(p,[0,0])))out+=label(307,268,'0',14,'#56697b');
+ function poly(keys,color,full){
+  if(!keys)return '';
+  let p=keys.map(k=>points[k]).filter(Boolean).map(px);
+  if(p.length<2)return '';
+  return `<polyline points="${[...p,...(full?[p[0]]:[])].map(b=>b.join(',')).join(' ')}" stroke="${color}" stroke-width="3.3" stroke-linejoin="round" fill="${full?color:'none'}" fill-opacity=".1"/>`
+ }
+ out+=`<g clip-path="url(#${ui.id}clip)">`+poly(d.poly,'#1b5776',d.key===10||!!points.D);
+ if(d.key===10&&!st.step)out+=poly(d.poly2,'#006958',true);
+ for(let op of st.ops){
+  let a=px(op.a),b=px(op.b),flash=animate&&op.index===st.length-1&&prefs.motion;
+  out+=op.step.k===0?edge(a,b,op.step.seg,op.step.seg?'#006453':'#277493',flash?'class="freshLine" pathLength="1"':''):circleTrace(a,b,op.radius,op.step.arc,flash);
+ }
+ out+=`</g><g class="instrument" clip-path="url(#${ui.id}clip)">${instrument(st,ui)}</g>`;
+ const unique=[];
+ for(const [name,p] of Object.entries(points)){
+  if(unique.some(q=>same(q,p)))continue;
+  unique.push(p);
+  let seen=Object.keys(points).filter(k=>same(points[k],p)),title=seen.join('=');
+  let col=name.startsWith('Z')?'#a12034':name==='U'||name==='V'?'#9b4807':d.pts[name]?'#174578':'#006351';
+  let [x,y]=px(p),xdir=p[0]===-1||p[0]>5?-1:1,ydir=p[1]===-1?1:-1;
+  let dx=xdir*(title.length>2?28:17),dy=ydir<0?-11:23;
+  if(name==='U'||name==='V'){dx=name==='U'?17:-19;dy=name==='U'?-11:16}
+  if(d.key===7&&name==='Z'){dx=12;dy=-13}
+  if(d.key===17&&name==='K′'){dx=24;dy=-6}
+  if(d.key===17&&name==='K'){dx=-19;dy=2}
+  if(d.key===17&&name==='P″'){dx=-20;dy=20}
+  if(d.key===10&&name==='B′'){dx=6;dy=24}
+  if(d.key===6&&name==='A′'){dx=19;dy=-9}
+  if(d.key===6&&name==='B'){dx=-16;dy=-14}
+  if(d.key===10&&name==='C′'){dx=-19;dy=21}
+  out+=circle(x,y,7.4,col,'stroke="#fff" stroke-width="2.4"')+label(x+dx,y+dy,title,20,col,'paint-order="stroke" stroke="#fffefb" stroke-width="4"');
+ }
+ out+=`<g class="onTop">${overlay(st,ui)}</g>`;
+ return `<svg class="drawPaper" tabindex="${st.step?0:-1}" role="application" aria-label="Zeichenfläche. Pfeiltasten bewegen das Fadenkreuz. Eingabe setzt einen Punkt. Alternativ die Punkttasten verwenden." viewBox="0 0 640 500" xmlns="http://www.w3.org/2000/svg">${out}</svg>`;
+}
+function instrument(st,ui){
+ if(!ui.a||!st.step)return '';
+ let a=px(ui.a),b=ui.b||ui.hover;
+ if(ui.tool===2)return '';
+ if(ui.tool===1&&st.step.arc){
+  let pt=b&&dist(b,ui.a)>.1?px(b):px(st.pts[st.step.b]),d=dist(a,pt)||1;
+  if(d===1)pt=[a[0]-1,a[1]];
+  b=a.map((v,j)=>v+ui.radius*40*(pt[j]-v)/d);
+ }else if(!b)b=[a[0]+(a[0]>360?-122:122),a[1]+(a[1]>300?-46:46)];
+ else b=px(b);
+ return ui.tool===0?ruler(a,b):divider(a,b)
+}
+function overlay(st,ui){
+ if(!st.step)return '';
+ let out='';
+ if(ui.a)out+=circle(...px(ui.a),12.5,'none','stroke="#a73223" stroke-width="3"');
+ if(ui.b&&!st.step.arc)out+=circle(...px(ui.b),12.5,'none','stroke="#13866f" stroke-width="3"');
+ if(ui.a&&ui.tool===2)out+=circle(...px(ui.a),5,'#0e8767');
+ if(ui.cursor){
+  let [x,y]=px(ui.cursor);out+=line(x-13,y,x+13,y,'#b55a10',2.4)+line(x,y-13,x,y+13,'#b55a10',2.4)
+ }
+ return out
+}
+
+let activity=null,practice=null,drag=null;
+const fresh=(id,key)=>({id,key,tool:0,radius:4.5,a:null,b:null,err:'',cursor:null,hover:null});
+function reset(){activity=null;practice=null;drag=null}
+function current(){
+ if(panel==='practice'&&practice)return practice;
+ if(panel||screen!=='play'||!s||!has(dNow())||isDone())return null;
+ const d=dNow();
+ if(!activity||activity.d!==d||activity.owner!==s){
+  let trail=(s.work??={})[d.key]??=[];
+  let ui=fresh('live',d.key);
+  activity={d,ui,trail,owner:s};
+  updateStep(activity);
+ }
+ return activity
+}
+function clear(ui){ui.err='';ui.a=null;ui.b=null;ui.hover=null;ui.cursor=null;drag=null}
+function updateStep(c){
+ let {ui,d,trail}=c,st=stateOf(d,trail);
+ clear(ui);
+ if(st.step?.keep)ui.radius=st.radius;
+ if(st.step)ui.tool=d.key===13||d.key===17?-1:st.step.k;
+ if(c.owner){
+  let old=aNow();
+  if(d.extra&&st.ans.length===8&&old[8]!=null)st.ans[8]=old[8];
+  s.answer[d.key]=st.ans;
+ }
+}
+const toolOpen=(c,i)=>!c.owner?c.d.key!==3||i!==1:unlocked(i,s.done);
+function badge(st,pt){
+ if(!pt)return '';
+ let label=Object.keys(st.pts).find(k=>same(st.pts[k],pt));
+ return label||fmt(pt)
+}
+function liveText(st,ui){
+ if(!st.step)return '';
+ if(ui.err)return `<span class="invalid">${esc(ui.err)}</span>`;
+ if(ui.tool<0)return 'Wählt zuerst ein Werkzeug.';
+ const a=badge(st,ui.a),b=badge(st,ui.b);
+ if(ui.tool===2)return ui.a?`Markierung bei <b>${fmt(ui.a)}</b>`:'Tippt auf einen Gitterpunkt.';
+ if(ui.tool===1&&st.step.arc)return a?`Nadel in <b>${a}</b> · ${ui.radius===st.radius?'gleiche Öffnung':'Öffnung '+txtNum(ui.radius)}`:'Setzt die Nadel auf einen Punkt.';
+ if(!a)return ui.tool===0?'Zieht von Punkt zu Punkt oder tippt beide nacheinander an.':'Setzt zuerst die Nadel, dann die Mine.';
+ if(!b)return ui.tool===0?`Kante an <b>${a}</b> · zweiten Punkt wählen`:`Nadel in <b>${a}</b> · Mine ansetzen`;
+ return ui.tool===0?`Kante durch <b>${a}</b> und <b>${b}</b>`:`Nadel in <b>${a}</b> · Mine bei <b>${b}</b>`;
+}
+function drawBoard(c,done=false,flash=false){
+ let {d,ui,trail}=c,st=stateOf(d,trail),step=st.step;
+ let tools=namesT.map((name,i)=>`<button type="button" class="device" data-lab="choose" data-idx="${i}" aria-pressed="${ui.tool===i}" ${toolOpen(c,i)?'':'disabled'}>${glyph(i)}${name}${toolOpen(c,i)?'':icon('lock')}</button>`).join('');
+ let tips=step?`<div class="labPrompt" aria-live="polite"><b>Schritt ${st.length+1} / ${st.steps.length}</b><span>${step.q}</span></div>`:'';
+ let keys=step&&ui.tool!==2&&ui.tool!==-1?`<div class="snapbuttons" aria-label="Punkte direkt auswählen">${Object.keys(st.pts).map((k,i)=>`<button type="button" data-lab="anchor" data-idx="${i}" class="snapkey" aria-label="Punkt ${k} wählen">${k}</button>`).join('')}</div>`:'';
+ let rad=step?.arc&&ui.tool===1?`<div class="opening"><label for="${ui.id}radius">Öffnung <b class="readRad">${txtNum(ui.radius)} LE</b></label>${step.keep?'<span>Öffnung fixiert</span>':`<input id="${ui.id}radius" type="range" min="2" max="7" step="0.5" value="${ui.radius}" data-radius="1" aria-label="Zirkelöffnung in Längeneinheiten">`}</div>`:'';
+ let cmd=step&&ui.tool>=0?ui.tool===0?(step.seg?'Strecke zeichnen':'Gerade zeichnen'):ui.tool===1?(step.arc?'Bögen schlagen':'Bogen schlagen'):step.k===2?`${step.name} setzen`:'Punkt setzen':'Werkzeug wählen';
+ let op=step?`<div class="labLive" role="status">${liveText(st,ui)}</div>${rad}${keys}
+ <button type="button" class="btn green makeStroke" data-lab="draw" ${ui.tool<0?'disabled':''}>${icon('pencil')}${cmd}</button>`:`<div class="labOK"><strong>${icon('check')} Konstruktion fertig</strong>
+ <p>${st.steps.filter(o=>o.k===2).map(o=>`${o.name}${fmt(st.pts[o.name])}`).join(' · ')}</p>${d.extra&&c.owner?`<label class="extra">${d.extra[0]} ${numberInput(8,aNow()[8],d.extra[0])}</label>`:''}${done?'':c.owner?'<small>Prüft jetzt eure Antwort.</small>':'<p>Die Konstruktionsspuren zeigen euren Lösungsweg.</p>'}</div>`;
+ return `<div class="lab ${step?'':'finishedLab'}" id="${ui.id}Bench">${step?`<div class="toolTabs">${tools}</div>${tips}`:''}<div class="labGrid"><div class="paperPad">${graph(d,st,ui,flash)}</div><div class="labRight">${op}${done?'':`<div class="editStrokes">${step?`<button type="button" class="plain" data-lab="clear">${icon('reset')}Neu ansetzen</button>`:''}${st.length?`<button type="button" class="plain" data-lab="back">Ein Schritt zurück</button>`:''}</div>`}</div></div></div>`
+}
+function board(d,done){
+ let c=done?{d,ui:fresh('live',d.key),trail:history(d),owner:s}:current();
+ if(!c||done&&!ready(d))return '';
+ return drawBoard(c,done)
+}
+function refresh(c,flash=false){
+ const id=c.owner?'#board':'#demoPanel';
+ if(c.owner){clean();save()}
+ $(id).innerHTML=drawBoard(c,false,flash);
+ if(c.owner)feedback();
+}
+function updateTool(c){
+ let {d,ui,trail}=c,st=stateOf(d,trail);
+ if(!st.step)return;
+ const root=`#${ui.id}Bench `;
+ const slot=(k,v)=>{let el=$(root+k);if(el)el.innerHTML=v};
+ slot('.instrument',instrument(st,ui));slot('.onTop',overlay(st,ui));slot('.labLive',liveText(st,ui));
+ if(st.step.arc&&ui.tool===1){
+  slot('.readRad',txtNum(ui.radius)+' LE');let slider=$(root+'[data-radius]');if(slider)slider.value=ui.radius
+ }
+}
+function select(c,p){
+ const {d,ui,trail}=c,st=stateOf(d,trail);
+ if(!st.step)return;
+ ui.err='';ui.hover=null;ui.cursor=null;
+ if(ui.tool===-1)ui.err='Wählt zuerst ein Werkzeug.';
+ else if(ui.tool===2||!ui.a||ui.b||st.step.arc&&ui.tool===1){ui.a=p;ui.b=null}
+ else if(!same(ui.a,p))ui.b=p;
+ else ui.err='Wählt noch einen anderen Punkt.';
+ updateTool(c)
+}
+function draw(c){
+ let {d,ui,trail}=c,st=stateOf(d,trail);
+ if(!st.step)return;
+ let v=testStep(d,st,ui.tool,ui.a,ui.b,ui.radius);
+ if(v.err){
+  let attempt=!!ui.a;clear(ui);ui.err=v.err;
+  if(c.owner&&attempt){s.miss[d.key]=(s.miss[d.key]||0)+1;save()}
+  updateTool(c);return
+ }
+ trail.push(v);updateStep(c);
+ if(c.owner)sound([659]);
+ refresh(c,true);
+ if(c.owner&&ready(d))intoView(d.extra?$('#board .extra'):$('#answerPanel'))
+}
+function exercise(d){
+ if(!d)return;
+ let c={d,ui:fresh('sample',d.key),trail:[],owner:null};
+ practice=c;updateStep(c);
+ showPanel('practice',d.t,`<p class="tryLead">${d===demo?'Spiegelt A(−3|2) an Z(1|1). Hier könnt ihr beide Werkzeuge ausprobieren. Die Mission bleibt unverändert.':'Übung ohne Änderung am Spielstand. '+d.q}</p><div id="demoPanel">${drawBoard(c)}</div><div class="modalActions">${button('labReplay','reset','Erneut üben','btn hint')}${button('close','check','Schließen','btn green')}</div>`,'workModal');
+}
+function kit(){
+ const count=s?.done||0;
+ let options=[3,6,7,10,13,17].filter(n=>n<count||n===3&&count===3||n===6&&count===6);
+ showPanel('kit','Euer Werkzeugkoffer',`<p>Mit jedem der ersten beiden Messingräder öffnet sich ein Fach. Die Werkzeuge bleiben euch bis zur Turmtür erhalten.</p>${[0,1].map(i=>`<div class="kitdetail">${glyph(i)}<div><b>${namesT[i]} · ${unlocked(i,count)?'freigeschaltet':i?'nach der Laternenwerkstatt':'nach der Backstube'}</b><p>${i?'Die Nadel kommt ins Zentrum. Öffnet die Mine bis zum Ausgangspunkt und schlagt mit gleicher Öffnung einen Bogen.':'Legt die Kante an zwei Punkten an. Tippt sie nacheinander an oder zieht vom ersten Punkt zum zweiten.'}</p></div></div>`).join('')}<p><b>Stift</b> · Markiert den gesuchten Punkt im Gitter. Mit den Pfeiltasten lässt sich das Fadenkreuz bewegen. Die Eingabetaste übernimmt die Position.</p>
+ ${options.length?`<h3>In Ruhe üben</h3><div class="rehearse">${options.map(i=>button('repeatLab','pencil',tasks[i].t,'plain',`data-i="${i}"`)).join('')}</div>`:''}<div class="modalActions">${button('close','check','Schließen','btn green')}</div>`)
+}
+function handle(act,idx){
+ let c=current();if(!c)return;
+ const {d,ui,trail}=c,st=stateOf(d,trail);
+ if(act==='back'&&trail.length){trail.pop();updateStep(c);refresh(c);return}
+ if(!st.step)return;
+ if(act==='choose'&&toolOpen(c,idx)){
+  clear(ui);ui.tool=idx;refresh(c);
+  let target=$(`#${ui.id}Bench [data-lab="choose"][data-idx="${idx}"]`);if(target)target.focus({preventScroll:true})
+ }
+ if(act==='anchor')select(c,Object.values(st.pts)[idx]);
+ if(act==='draw')draw(c);
+ if(act==='clear'){clear(ui);updateTool(c)}
+}
+function eventPaper(e){
+ const sheet=e.target.closest?.('.drawPaper');
+ if(!sheet)return;
+ const c=current();
+ if(!c||!plans[c.d.key][c.trail.length])return;
+ return {sheet,c}
+}
+function at(e,sheet,c,move=false){
+ let b=sheet.getBoundingClientRect();
+ const x=((e.clientX-b.left)*640/b.width-320)/40,y=(250-(e.clientY-b.top)*500/b.height)/40;
+ const clamp=(n,max)=>Math.max(-max,Math.min(max,n));
+ let p=[clamp(x,7),clamp(y,5)],st=stateOf(c.d,c.trail);
+ if(c.ui.tool!==2){
+  let pts=Object.values(st.pts).sort((a,b)=>dist(p,a)-dist(p,b));
+  if(dist(pts[0],p)<.49)return pts[0];
+ }
+ const scale=c.d.key===7?2:1;
+ return move?p:p.map(v=>Math.round(v*scale)/scale)
+}
+function dragRadius(c,a,b){
+ c.ui.radius=Math.max(2,Math.min(7,Math.round(dist(a,b)*2)/2));
+}
+document.addEventListener('pointerdown',e=>{
+ let pick=eventPaper(e);if(!pick||e.button!==0||e.isPrimary===false)return;
+ let {sheet,c}=pick;let p=at(e,sheet,c);
+ drag={p,sheet,c,id:e.pointerId,x:e.clientX,y:e.clientY,moved:false};
+ sheet.setPointerCapture?.(e.pointerId);
+ e.preventDefault();
+});
+document.addEventListener('pointermove',e=>{
+ if(!drag||drag.id!==e.pointerId)return;
+ let {p,sheet,c}=drag,ui=c.ui,step=plans[c.d.key][c.trail.length];
+ if(!step||ui.tool<0||!drag.moved&&Math.hypot(e.clientX-drag.x,e.clientY-drag.y)<6)return;
+ drag.moved=true;
+ let pt=at(e,sheet,c,true);
+ ui.a=ui.tool===2?at(e,sheet,c):p;ui.hover=pt;ui.b=null;ui.err='';ui.cursor=null;
+ if(ui.tool===1&&step.arc&&!step.keep)dragRadius(c,p,pt);
+ updateTool(c)
+});
+document.addEventListener('pointerup',e=>{
+ if(!drag||drag.id!==e.pointerId)return;
+ let {p,sheet,c,moved}=drag;drag=null;
+ if(c!==current())return;
+ let q=at(e,sheet,c),ui=c.ui,step=plans[c.d.key][c.trail.length];
+ if(!step)return;
+ if(!moved||ui.tool===2||ui.tool<0){select(c,q);return}
+ ui.a=p;ui.b=null;ui.hover=null;
+ if(step.arc&&ui.tool===1){
+  if(!step.keep)dragRadius(c,p,at(e,sheet,c,true));updateTool(c)
+ }else select(c,q)
+});
+document.addEventListener('pointercancel',()=>{if(drag){const c=drag.c;clear(c.ui);updateTool(c)}});
+document.addEventListener('keydown',e=>{
+ let hit=eventPaper(e);if(!hit)return;
+ let {c}=hit,ui=c.ui;
+ let move={ArrowRight:[1,0],ArrowLeft:[-1,0],ArrowUp:[0,1],ArrowDown:[0,-1]}[e.key];
+ if(move){
+  e.preventDefault();ui.cursor=(ui.cursor||[0,0]).map((v,i)=>Math.max(i?-5:-7,Math.min(i?5:7,v+move[i]*(c.d.key===7?.5:1))));
+  ui.hover=ui.cursor;updateTool(c)
+ }else if(e.key==='Enter'||e.key===' '){e.preventDefault();select(c,ui.cursor||[0,0])}
+});
+document.addEventListener('input',e=>{
+ if(e.target.dataset.radius===undefined)return;
+ let c=current();if(!c||plans[c.d.key][c.trail.length]?.keep)return;
+ c.ui.err='';c.ui.radius=Number(e.target.value);updateTool(c)
+});
+document.addEventListener('click',e=>{
+ let el=e.target.closest?.('button[data-lab]');if(el&&!el.disabled)handle(el.dataset.lab,Number(el.dataset.idx))
+});
+return {inventory,has,ready,prize,board,kit,exercise,reset,showDemo:()=>exercise(demo),replay:()=>exercise(practice?.d),name:d=>d.key===3?'Lineal':'Zirkel & Lineal'};
+
+})();
 const $=q=>document.querySelector(q), $$=q=>Array.from(document.querySelectorAll(q));
 const esc=s=>String(s??'').replace(/[&<>"']/g,ch=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':'&quot;',"'":'&#39;'}[ch]));
 const paths={
@@ -421,7 +891,7 @@ if('speechSynthesis' in window)try{speechSynthesis.getVoices()}catch{}
 function toast(str){clearTimeout(timerMsg);$('#message').textContent=str;$('#message').classList.add('show');timerMsg=setTimeout(()=>$('#message').classList.remove('show'),3700)}
 function updateTime(){
  let now=Date.now();if(screen==='play'&&s&&!s.won&&panel!=='pause')s.sec+=Math.max(0,now-tick)/1000;tick=now;
- let tm=$('#time');if(!tm)return;
+ let tm=$('#time');if(!tm||!s)return;
  let rem=s.limit*60-s.sec;tm.textContent=s.limit?time(Math.ceil(rem)):time(s.sec);
  let late=s.limit>0&&rem<=0;$('.clock').classList.toggle("late",late);$('#overtime').hidden=!late;
 }
@@ -451,7 +921,7 @@ function home(){
  $('#main').innerHTML=`<section class="intro">
  <div class="kicker"><i></i>${icon("star")} Escape Game · Punktsymmetrie</div>
  <h1>Das Geheimnis<br><em>der Weihnachtsuhr</em></h1>
- <p class="lead">Die Weihnachtsuhr steht still. Helft Mira und Finn, die sechs Messingräder zu finden, und öffnet die Turmtür, bevor der Schlitten das Tal verpasst.</p>
+ <p class="lead">Die Weihnachtsuhr steht still. Helft Mira und Finn, Zirkel und Lineal freizuschalten. Findet die sechs Messingräder und öffnet die Turmtür, bevor der Schlitten das Tal verpasst.</p>
  <div class="facts"><span>${icon("door")}6 Räume</span><span>${icon("key")}18 Prüfungen</span><span>${icon("time")}90 Minuten</span></div>
  ${s?`<div class="resume"><div><b>${s.name?esc(s.name):"Eure Mission"}</b> · ${s.won?"Geschafft":`${Math.min(s.done,18)} von 18 Prüfungen gelöst`}</div><div class="progressbar"><i style="width:${Math.min(100,s.done/18*100)}%"></i></div></div>`:`<div class="setup">
  <label>Teamname <small>(optional)</small><input type="text" id="team" maxlength="30" autocomplete="off" placeholder="z. B. Schneefüchse" value="${esc(startName)}"></label>
@@ -475,32 +945,33 @@ function play(){
  <div class="place"><img src="${art[room]}" alt=""><div><span class="kicker">${last?'Finale':`Raum ${pad(room+1)} von 06 · ${r.min} Min.`}</span><h2>${last?'Das Ziffernblatt':r.n}</h2></div></div>
  <div class="scene"><div class="speech"><b>${names[d.who]}</b><p>„${d.line}“</p></div>
  <div class="actions">${button("talk","talk","Dialog","textBtn",'aria-label="Dialog"')}${button("voice","sound","Vorlesen","textBtn",'aria-label="Vorlesen"')}</div></div>
+ <div id="toolCase">${studio.inventory()}</div>
  <div class="treasure"><div>Messingräder <b>${Math.min(6,Math.floor(s.done/3))} / 6</b></div>${wheels(Math.min(6,Math.floor(s.done/3)))}</div>
  </aside>
- <section class="sheet" aria-label="Aufgabe">
- <div class="eyebrow"><span>${last?"Die Turmtür":`Prüfung ${s.at%3+1} von 3`}</span><i></i>${[7,10].includes(s.at)?`<span class="toolsNote">${icon('pencil')}Zirkel &amp; Lineal</span>`:icon(last?'lock':'star')}</div>
+ <section class="sheet ${studio.has(d)?'labSheet':''}" aria-label="Aufgabe">
+ <div class="eyebrow"><span>${last?"Die Turmtür":`Prüfung ${s.at%3+1} von 3`}</span><i></i>${studio.has(d)?`<span class="toolsNote">${icon('pencil')}${studio.name(d)}</span>`:icon(last?'lock':'star')}</div>
  <h2 tabindex="-1" id="taskTitle">${d.t}</h2>
  <p class="question">${d.q}</p>
  <form id="checkForm"><div id="board"></div>
  <div id="answerPanel"></div></form></section></div></div>`;
  redraw();updateTime()
 }
-function redraw(){let d=dNow(),a=aNow();$('#board').innerHTML=boardHTML(d,a,isDone());feedback()}
+function redraw(){let d=dNow(),a=aNow();$('#board').innerHTML=(studio.has(d)&&studio.board(d,isDone()))||boardHTML(d,a,isDone());feedback()}
 function feedback(){
  let d=dNow(),tips=s.tips[s.at]||0,done=isDone(),reward=done&&(s.at+1)%3===0&&s.at!==18,r=rooms[Math.floor(s.at/3)];
  let hints=tips?`<div class="hints">${d.h.slice(0,tips).map((v,i)=>`<p><b>Tipp ${i+1}</b> ${v}</p>`).join('')}</div>`:"";
- $('#answerPanel').innerHTML=done?`<div id="success" role="status"><b>${icon("check")} ${reward?"Raum geschafft!":"Richtig gelöst!"}</b><p>${d.sol}</p>${reward?`<div class="prize"><span class="wheel found">${r.code}</span><div><b>Messingrad ${Math.floor(s.at/3)+1} gefunden</b><br>${d.piece}</div></div>`:''}</div>
- <div class="checkrow solved">${button('next','play',s.at===17?'Zum letzten Schloss':reward?'Nächster Raum':'Weiter','btn green')}</div>`:
+ $('#answerPanel').innerHTML=done?`<div id="success" role="status"><b>${icon("check")} ${reward?"Raum geschafft!":"Richtig gelöst!"}</b><p>${d.sol}</p>${reward?`<div class="prize"><span class="wheel found">${r.code}</span><div><b>Messingrad ${Math.floor(s.at/3)+1} gefunden</b><br>${d.piece}</div></div>${studio.prize(s.done)}`:''}</div>
+ <div class="checkrow solved">${button('next','play',s.at===17?'Zum letzten Schloss':s.at===2?'Mit Lineal weiter':s.at===5?'Mit Zirkel weiter':reward?'Nächster Raum':'Weiter','btn green')}</div>`:
  `${hints}<div id="mistake" role="alert" ${liveMsg?'':'hidden'}>${liveMsg}</div><div class="checkrow">
  ${button(tips>=d.h.length?'again':'hint','bulb',tips>=d.h.length?'Tipps gelesen':`Tipp ${tips+1} von ${d.h.length}`,"btn hint",tips>=d.h.length?'disabled':'')}
- <button class="btn green" type="submit">${icon(s.at===18?"key":"check")}<span>${s.at===18?"Schloss öffnen":"Antwort prüfen"}</span></button></div>`
+ <button class="btn green" type="submit" ${studio.ready(d)?'':'disabled'}>${icon(s.at===18?"key":"check")}<span>${!studio.ready(d)?"Erst konstruieren":s.at===18?"Schloss öffnen":"Antwort prüfen"}</span></button></div>`
 }
 function win(){
  $('#main').innerHTML=`<section class="victory"><div class="kicker">${icon('star')} Mission erfüllt</div><h1>Die Uhr schlägt.<br><em>Die Tür ist offen!</em></h1>
  <p class="lead">„Hört ihr die Glocken?“, ruft Mira. „Da oben fliegt schon der Schlitten!“ Finn schiebt die schwere Tür auf. Aus allen Fenstern des Tals funkelt Weihnachtslicht.</p>
  <p class="stats">${s.name?`<b>${esc(s.name)}</b> · `:''}18 Prüfungen · 6 Messingräder · ${time(s.sec)} Spielzeit</p>
  <div class="go">${button('export','save','Lernprotokoll','btn gold')}${button('print','print','Drucken','btn glass')}${button('log','book','Missionsbuch','btn glass')}</div></section>
- <div class="ending"><div class="result"><p class="eyebrow">Das letzte Schloss</p><p>${tasks[18].sol}</p></div><h2>Ein Muster für den Schlitten</h2>
+ <div class="ending"><div class="actions">${button("kit","pencil","Konstruktionen noch einmal üben","plain")}</div><div class="result"><p class="eyebrow">Das letzte Schloss</p><p>${tasks[18].sol}</p></div><h2>Ein Muster für den Schlitten</h2>
  <p>Zeichnet auf Blatt 2 ein Muster aus genau sieben gleichen Punkten, das punktsymmetrisch zu Z ist. Erklärt, warum ein Punkt in Z liegen muss. Wäre das auch mit acht Punkten nötig?</p>
  <label for="exit">Eure Begründung fürs Lernprotokoll</label><textarea id="exit" rows="3" maxlength="1400" placeholder="Außerhalb von Z …">${esc(s.exit)}</textarea>
  <details><summary>Eine mögliche Erklärung</summary>Außerhalb von Z treten Punkte immer paarweise auf. Bei sieben Punkten bilden sechs davon drei Paare. Nur der siebte Punkt kann allein in Z liegen. Bei acht verschiedenen Punkten braucht man vier Paare und Z bleibt frei.</details>
@@ -511,6 +982,7 @@ function render(move=true){
  if(screen==='home')home();else if(screen==='play')play();else win();
  if(move){window.scrollTo(0,0);$('#main').focus({preventScroll:true})}
 }
+
 function evaluate(d,a){
  const yes='ok',empty='empty',no='no';
  if(d.type==='tiles'){
@@ -531,6 +1003,7 @@ function evaluate(d,a){
 function intoView(el){requestAnimationFrame(()=>{if(el&&!el.closest('[hidden]'))el.scrollIntoView({block:'nearest',behavior:prefs.motion?'smooth':'instant'})})}
 function check(){
  if(screen!=='play'||isDone()||panel)return;
+ if(!studio.ready(dNow())){liveMsg="Schließt erst alle Konstruktionsschritte ab.";feedback();return}
  const d=dNow(),a=aNow(),res=evaluate(d,a);updateTime();
  if(res!=='ok'){
   if(res==='empty')liveMsg=d.type==='order'?'Legt erst alle vier Schritte fest.':['cookies','multi','tiles','stamp'].includes(d.type)?'Trefft zuerst eine Auswahl.':'Füllt zuerst alle Felder aus.';
@@ -544,6 +1017,7 @@ function check(){
  }
  sound(s.done%3===0?[523,659,784,1046]:[587,784]);
  redraw();save();$('#success').setAttribute('tabindex','-1');$('#success').focus({preventScroll:true});intoView($('#answerPanel'));
+ $('#toolCase').innerHTML=studio.inventory();
  let n=Math.floor(s.done/3);$('.treasure').innerHTML=`<div>Messingräder <b>${n} / 6</b></div>${wheels(n)}`;
  $('.meter .progressbar').setAttribute('aria-valuenow',s.done);
  $$('.meter .progressbar span')[s.at].className='on';
@@ -555,6 +1029,7 @@ function next(){
  cursor=0;brush=1;s.at++;clean();save();render();
 }
 function launch(resume){
+ studio.reset();
  if(!resume){s=empty();s.name=startName.trim();s.limit=startLimit;save();sound([523,659,784])}
  screen=s.won?'win':'play';tick=Date.now();cursor=0;brush=1;liveMsg="";render();
 }
@@ -570,8 +1045,9 @@ function instructions(){
  showPanel('how','So spielt ihr',`<p>Am Heiligabend bleibt die Weihnachtsuhr stehen. Die Turmtür ist verriegelt. Holt die sechs Messingräder aus den Werkstätten und knackt mit ihnen das Zahlenschloss.</p>
  <ol><li><b>Bildet ein Team.</b> Spielt einzeln, zu zweit oder zu dritt. Wechselt euch beim Vorlesen, Zeichnen und Prüfen nach jedem Raum ab.</li>
  <li><b>Legt das Material bereit.</b> Ihr braucht die beiden Konstruktionsblätter oder kariertes Papier, Bleistift, Zirkel und Lineal. Eine Einheit entspricht zwei kleinen Kästchen.</li>
+ <li><b>Öffnet den Werkzeugkoffer.</b> Die Backstube bringt euch das Lineal. In der Laternenwerkstatt findet ihr den Zirkel. Tippt zum Anlegen zwei Punkte an oder zieht vom ersten zum zweiten. Mit dem Stift markiert ihr die Bildpunkte.</li>
  <li><b>Löst in jedem Raum drei Prüfungen.</b> Im Koordinatengitter könnt ihr Punkte antippen oder Zahlen eintragen. Nennt erst x, dann y. Gebt Zahlen ohne Einheit ein.</li>
- <li><b>Nutzt die Hilfen.</b> „Begriffe“ und gestufte Tipps kosten keine Punkte. Stimmt eure Antwort noch nicht, könnt ihr sie verändern. Nach jeder richtigen Lösung gibt es eine Erklärung.</li>
+ <li><b>Nutzt die Hilfen.</b> „Begriffe“ und gestufte Tipps kosten keine Punkte. Mit „Neu ansetzen“ löst ihr das Werkzeug, mit „Ein Schritt zurück“ entfernt ihr die letzte fertige Konstruktion im aktuellen Rätsel. Stimmt eure Antwort noch nicht, könnt ihr sie verändern. Nach jeder richtigen Lösung gibt es eine Erklärung.</li>
  <li><b>Merkt euch die Ziffern.</b> Im Missionsbuch stehen alle gefundenen Räder. Am Ende wartet das Schloss. Speichert euer Lernprotokoll, wenn ihr fertig seid.</li></ol>
  <p>Die Uhr ist eine Orientierung. „Pause“ hält sie an. Ihr könnt nach Ablauf weiterspielen. Die Spielzeit beginnt erst mit dem Start.</p><div class="modalActions">${button('close','check','Verstanden','btn green')}</div>`)
 }
@@ -582,11 +1058,11 @@ function glossary(){
 function teachers(){
  showPanel('teacher','Hinweise für Lehrkräfte',`<p><b>Mathematik 7 · Gymnasium Bayern</b><br><a href="${curriculum}" target="_blank" rel="noopener noreferrer">LehrplanPLUS M7 2.1 – Achsen- und punktsymmetrische Figuren</a></p>
  <p>Die Klasse erkennt Punktsymmetrie, konstruiert Bildpunkte und Zentren und begründet die Konstruktionen mit Lage und Abstand. Sie nutzt die Diagonalen eines Parallelogramms. Die letzte Doppelspiegelung dient der Vertiefung.</p>
- <h3>Vorbereitung</h3><p>Pro Team ein Gerät mit Browser, pro Person beide Konstruktionsblätter oder kariertes Papier, Bleistift, Lineal und Zirkel. Die HTML-Datei lokal speichern und direkt im Browser öffnen. Die Lernenden sollten Koordinaten lesen und mit dem Zirkel umgehen können.</p>
+ <div class="modalActions">${button('tryLab','pencil','Werkzeuge vorführen','btn green')}</div><h3>Vorbereitung</h3><p>Pro Team ein Gerät mit Browser, pro Person beide Konstruktionsblätter oder kariertes Papier, Bleistift, Lineal und Zirkel. Öffnet den Spiellink oder die gespeicherte HTML-Datei im Browser. Die Lernenden sollten Koordinaten lesen und mit dem Zirkel umgehen können.</p>
  <h3>90 Minuten im Überblick</h3>
  <table class="post"><tbody>${[['5 Min.','Einstieg und Rollenverteilung'],...rooms.map(r=>[r.min+' Min.',r.n+' · '+r.what]),['10 Min.','Schloss im Uhrturm'],['10 Min.','Sicherung auf Blatt 2 und Vergleich']].map(([n,b])=>`<tr><th>${n}</th><td>${b}</td></tr>`).join('')}</tbody></table>
- <p>Startet die 75-Minuten-Richtzeit nach dem Einstieg. Die Konstruktionen in Raum 3 und 4 werden auf Papier ausgeführt. Seht euch die Kreisbögen und Begründungen an. Das Spiel prüft die eingegebenen Ergebnisse. Bei Bedarf gemeinsam Tipps öffnen und am Ende die Konstruktionen vergleichen.</p>
- <h3>Datenschutz und Technik</h3><p>Verwendet einen Fantasienamen. Es gibt keinen Server und keine Anmeldung. Der letzte Spielstand bleibt, soweit unterstützt, lokal im Browser. Vor dem Gerätewechsel das Protokoll sichern. „Neue Mission“ entfernt nach Bestätigung den bisherigen Spielstand. Die Vorlesefunktion setzt eine lokale deutsche Stimme voraus.</p>
+ <p>Startet die 75-Minuten-Richtzeit nach dem Einstieg. Nach Raum 1 gibt es das Lineal, nach Raum 2 den Zirkel. Sechs Prüfungen in den Räumen 2 bis 6 verlangen Konstruktionen am Gerät. Die Werkzeuge sind anfangs vorausgewählt, in Raum 5 und 6 wählt das Team selbst. Bei 3.2 und 4.2 zeichnet die Klasse parallel auf Papier. Vergleicht am Ende Kreisbögen und Begründungen.</p>
+ <h3>Datenschutz und Technik</h3><p>Verwendet einen Fantasienamen. Das Spiel benötigt keine Anmeldung. Der letzte Spielstand bleibt, soweit unterstützt, lokal im Browser. Vor dem Gerätewechsel das Protokoll sichern. „Neue Mission“ entfernt nach Bestätigung den bisherigen Spielstand. Die Vorlesefunktion setzt eine lokale deutsche Stimme voraus.</p>
  <p class="fine">Die verlinkte Lehrplanseite ist die externe Fachquelle. Nur zum Aufrufen der Quelle ist Internet nötig. Szenen und Geschichte wurden für dieses Spiel gestaltet. Die Aufgaben verwenden eigene geometrische Zeichnungen.</p>`)
 }
 function settings(){
@@ -595,7 +1071,7 @@ function settings(){
  <div class="modalActions">${button('how','book','Spielregeln','btn hint')}${s?button('reset','reset','Neue Mission','btn hint'):''}${button('close','check','Fertig','btn green')}</div>`)
 }
 function journal(){
- showPanel('log','Euer Missionsbuch',`${wheels(Math.min(6,Math.floor(s.done/3)))}<p>${s.name?'<b>'+esc(s.name)+'</b> · ':''}${Math.min(s.done,18)} von 18 Prüfungen gelöst · ${time(s.sec)} Arbeitszeit</p>
+ showPanel('log','Euer Missionsbuch',`${wheels(Math.min(6,Math.floor(s.done/3)))}<div class="actions">${button("kit","pencil","Werkzeugkoffer öffnen","plain")}</div><p>${s.name?'<b>'+esc(s.name)+'</b> · ':''}${Math.min(s.done,18)} von 18 Prüfungen gelöst · ${time(s.sec)} Arbeitszeit</p>
  ${rooms.map((r,i)=>{
  let count=Math.min(3,Math.max(0,s.done-i*3));return `<details class="record" ${Math.floor(s.at/3)===i?'open':''}><summary><img src="${art[i]}" alt="">${i+1}. ${r.n} <b>${count}/3</b></summary>
  ${count===3?`<p><b>Messingrad ${r.code}</b> · ${r.rule}</p>`:''}
@@ -610,7 +1086,7 @@ function protocol(){
   data.push([`${i+1}. ${r.n}`,completed===3?`Messingrad ${r.code} · ${r.rule}`:'Raum in Arbeit']);
   for(let j=0;j<completed;j++){
    let k=3*i+j;
-   data.push([tasks[k].t+` · ${s.tips[k]||0} Tipps · ${s.miss[k]||0} Fehlversuche`,tasks[k].sol])
+   data.push([tasks[k].t+` · ${s.tips[k]||0} Tipps · ${s.miss[k]||0} Fehlversuche`,tasks[k].sol+(s.work?.[k]?.length?` (${s.work[k].length} Konstruktionsschritte am Gerät)`:'' )])
   }
  });
  if(s.won)data.push(['Das letzte Schloss',tasks[18].sol]);
@@ -631,6 +1107,10 @@ function dispatch(act,i,el){
  let d=s?dNow():null,a=s?aNow():null;
  if(['pick','tile','brush','target','undo','clear','hint'].includes(act)&&(screen!=='play'||isDone()))return;
  switch(act){
+ case 'kit':studio.kit();break;
+ case 'tryLab':studio.showDemo();break;
+ case 'repeatLab':studio.exercise(tasks[i]);break;
+ case 'labReplay':studio.replay();break;
  case 'start':launch(false);break;
  case 'resume':launch(true);break;
  case 'home':updateTime();save();screen='home';render();break;
@@ -699,6 +1179,11 @@ document.addEventListener('submit',e=>{e.preventDefault();if(e.target.id==='chec
 document.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.id==='team'&&!panel)launch(false)});
 document.addEventListener('fullscreenchange',renderHeader);
 render(false);
+function openWorkshopPreview(){
+ if(window.location?.hash==='#werkstatt'&&screen==='home'&&!panel)studio.showDemo();
+}
+window.addEventListener('hashchange',openWorkshopPreview);
+openWorkshopPreview();
 
 })();
 </script>
